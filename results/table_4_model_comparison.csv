@@ -1,0 +1,57 @@
+scheme,model,RMSE,MAE,R2,MAPE,sMAPE
+leave-one-day-out,Proposed method,1.16098,0.622385,0.921934,12.675,12.3628
+leave-one-day-out,Unpenalized Fourier + LightGBM,1.16702,0.737243,0.92112,21.2068,18.8188
+leave-one-day-out,Physics only,1.16875,0.694581,0.920886,18.8765,17.1525
+leave-one-day-out,Unpenalized Fourier + ML ensemble,1.17356,0.75095,0.920233,21.4595,19.162
+leave-one-day-out,Unpenalized Fourier + GBR,1.17367,0.752667,0.920218,21.1999,19.4982
+leave-one-day-out,Unpenalized Fourier,1.17572,0.769833,0.919939,24.2851,20.6443
+leave-one-day-out,Penalized Fourier + LightGBM,1.17986,0.746046,0.919374,21.8253,18.9836
+leave-one-day-out,GPR,1.18832,0.746003,0.918213,19.4181,16.8737
+leave-one-day-out,Penalized Fourier + ML ensemble,1.19174,0.759885,0.917742,22.0897,19.2099
+leave-one-day-out,Penalized Fourier + GBR,1.19252,0.759182,0.917635,21.7919,19.1731
+leave-one-day-out,Unpenalized Fourier + XGBoost,1.19768,0.777384,0.91692,22.4015,19.6056
+leave-one-day-out,SVR,1.19926,0.705301,0.916701,18.4032,16.289
+leave-one-day-out,Time series regression,1.19943,0.775982,0.916677,24.5209,20.7554
+leave-one-day-out,Penalized Fourier,1.20052,0.782049,0.916526,25.1128,20.9354
+leave-one-day-out,Penalized Fourier + XGBoost,1.22092,0.785619,0.913666,22.8692,19.6901
+leave-one-day-out,GAM,1.24222,0.843505,0.910626,23.8404,20.297
+leave-one-day-out,MLP,1.26981,0.824658,0.906613,21.4095,18.6281
+leave-one-day-out,LightGBM (MAE-tuned),1.28647,0.788079,0.904146,18.5002,16.9596
+leave-one-day-out,MLR,1.29779,0.858951,0.902451,30.5646,22.9137
+leave-one-day-out,LightGBM,1.32448,0.889261,0.898397,23.3293,20.0362
+leave-one-day-out,SVR (MAE-tuned),1.33701,0.863272,0.896467,31.7272,22.4256
+leave-one-day-out,GBR,1.3727,0.867054,0.890866,22.7434,19.6401
+leave-one-day-out,XGBoost,1.46332,0.912074,0.87598,25.4752,21.2809
+leave-one-day-out,DT,1.84091,1.27964,0.803719,34.4801,29.2877
+leave-one-day-out,ARIMA,3.96481,3.3741,0.0895462,130.789,68.6484
+leave-one-day-out,Exponential smoothing,4.04671,3.25461,0.0515443,116.041,65.0756
+leave-one-day-out,Fourier (hour only),4.25114,3.67035,-0.0467056,130.117,73.9363
+leave-one-day-out,Naive,5.39368,3.65,-0.684933,110.52,63.3635
+chronological,SVR (MAE-tuned),1.0068,0.55324,0.959163,11.5813,11.2906
+chronological,GPR,1.01671,0.635913,0.958355,12.7667,12.3035
+chronological,Penalized Fourier + GBR,1.0434,0.621409,0.95614,16.4944,15.5512
+chronological,Unpenalized Fourier + GBR,1.04778,0.613343,0.955771,16.1867,15.0553
+chronological,Proposed method,1.05201,0.594636,0.955412,11.6298,11.9358
+chronological,Penalized Fourier + ML ensemble,1.07911,0.646451,0.953086,16.4643,15.6371
+chronological,Penalized Fourier + LightGBM,1.08196,0.634539,0.952838,16.3766,15.51
+chronological,GAM,1.08386,0.759508,0.952672,19.2112,17.3477
+chronological,Unpenalized Fourier + ML ensemble,1.08616,0.627696,0.952471,15.6703,14.7303
+chronological,MLP,1.08749,0.716597,0.952354,13.6663,13.7649
+chronological,Physics only,1.09815,0.656518,0.951416,16.3479,15.3616
+chronological,Unpenalized Fourier + LightGBM,1.09971,0.622462,0.951278,15.7405,14.7043
+chronological,Time series regression,1.10138,0.682483,0.95113,19.8514,17.1148
+chronological,Penalized Fourier,1.10395,0.675276,0.950902,19.7044,17.1886
+chronological,Unpenalized Fourier,1.11749,0.674367,0.94969,19.6696,17.223
+chronological,SVR,1.11808,0.585414,0.949637,11.1968,11.3092
+chronological,GBR,1.12314,0.767039,0.94918,21.4555,18.4232
+chronological,MLR,1.13249,0.665843,0.94833,16.5325,15.4973
+chronological,Unpenalized Fourier + XGBoost,1.14227,0.665074,0.947434,15.4451,14.7598
+chronological,Penalized Fourier + XGBoost,1.14514,0.695106,0.947169,16.6571,15.9682
+chronological,LightGBM (MAE-tuned),1.37757,0.968596,0.923547,17.3262,16.4312
+chronological,LightGBM,1.37971,0.968632,0.923309,18.1995,16.6663
+chronological,XGBoost,1.55566,0.819734,0.902501,18.0063,16.4387
+chronological,DT,1.61525,1.29126,0.894889,34.6037,28.7536
+chronological,Fourier (hour only),5.09225,4.41944,-0.0446974,113.462,79.9654
+chronological,ARIMA,5.20184,4.70586,-0.0901478,160.315,81.8966
+chronological,Exponential smoothing,5.2824,4.79732,-0.124175,176.711,81.7664
+chronological,Naive,7.55283,6.07628,-1.29821,199.97,94.255

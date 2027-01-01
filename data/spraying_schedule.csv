@@ -1,0 +1,7 @@
+day,date,spraying,flow_rate_mL_per_min,reading_interval_min
+Day 1,2025-07-19,1 min before each reading,900,5
+Day 2,2025-07-20,1 min before each reading,1000,15
+Day 3,2025-07-22,"60 min on, 5 min off",300,15
+Day 4,2025-07-23,"45 min on, 5 min off",300,15
+Day 5,2025-07-24,"30 min on, 5 min off",300,15
+Day 6,2025-07-26,"15 min on, 5 min off",300,15

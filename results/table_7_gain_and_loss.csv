@@ -1,0 +1,11 @@
+quantity,estimate,lower_95,upper_95
+Reduction in panel temperature (degC),10.787,7.12576,14.9063
+Expected gain in power (%),7.1334,4.75455,8.96404
+Measured change in current (%),-9.96422,-12.6274,-7.64458
+Measured change in power (%),-4.569,-6.99921,-2.64684
+Heating of the reference panel (degC per 100 W/m2),2.89788,2.67754,3.10622
+Heating of the cooled panel (degC per 100 W/m2),0.411663,0.153927,0.689488
+Temperature coefficient of open-circuit voltage (% per degC),-0.306193,-0.329678,-0.285871
+Median current loss (%),10,8.33333,11.3522
+Break-even temperature reduction (degC),22.4691,18.3838,25.8965
+Break-even irradiance (W/m2),852,745,942

@@ -1,0 +1,29 @@
+observations,scheme,model,RMSE,MAE,R2,MAPE,sMAPE
+201,chronological,Full method,1.05201,0.594636,0.955412,11.6298,11.9358
+201,chronological,Without Fourier series,1.03253,0.523956,0.957049,9.97854,10.1604
+201,chronological,Without LightGBM,1.13574,0.688712,0.948033,16.0643,15.2853
+201,chronological,Without bagging,1.03564,0.584464,0.956789,11.7241,11.978
+201,chronological,Without penalty,1.0646,0.591995,0.954339,11.9306,12.0369
+201,chronological,Without robust weights,0.981922,0.576542,0.961156,10.7327,11.0072
+201,chronological,Without temperature term,1.06853,0.586472,0.954002,11.4376,11.5594
+201,leave-one-day-out,Full method,1.16098,0.622385,0.921934,12.675,12.3628
+201,leave-one-day-out,Without Fourier series,1.16835,0.610031,0.920939,12.3036,12.0587
+201,leave-one-day-out,Without LightGBM,1.18799,0.719868,0.918259,18.5998,17.0166
+201,leave-one-day-out,Without bagging,1.16197,0.625702,0.921801,12.8326,12.4788
+201,leave-one-day-out,Without penalty,1.17172,0.634994,0.920484,13.2956,12.877
+201,leave-one-day-out,Without robust weights,1.13684,0.622823,0.925147,12.4153,12.2917
+201,leave-one-day-out,Without temperature term,1.1641,0.620318,0.921513,12.5373,12.3017
+216,chronological,Full method,1.03152,0.558345,0.957133,10.3163,10.6537
+216,chronological,Without Fourier series,1.03917,0.526207,0.956494,9.6922,9.87482
+216,chronological,Without LightGBM,1.14952,0.702316,0.946764,15.8676,15.216
+216,chronological,Without bagging,1.01623,0.546062,0.958394,10.4616,10.7392
+216,chronological,Without penalty,0.976875,0.552626,0.961554,10.1788,10.4257
+216,chronological,Without robust weights,1.04707,0.544482,0.95583,9.79996,9.98934
+216,chronological,Without temperature term,1.05372,0.575775,0.955267,10.4989,10.8122
+216,leave-one-day-out,Full method,2.03412,0.960238,0.765908,21.9966,18.4502
+216,leave-one-day-out,Without Fourier series,2.02404,0.941164,0.768222,21.2022,18.0458
+216,leave-one-day-out,Without LightGBM,2.02323,1.05095,0.768408,28.5108,23.267
+216,leave-one-day-out,Without bagging,2.03633,0.964035,0.765399,22.2612,18.566
+216,leave-one-day-out,Without penalty,2.03923,0.961675,0.764732,21.9529,18.5071
+216,leave-one-day-out,Without robust weights,2.03065,0.945127,0.766707,21.1918,17.9553
+216,leave-one-day-out,Without temperature term,2.02385,0.945416,0.768266,21.2187,18.0014

@@ -1,0 +1,8 @@
+condition,3,6,12,30,90,365
+Correct physical model,46.5824,47.1654,39.3923,31.3305,21.1918,7.12273
+Smooth daily pattern,62.4696,48.2771,49.4731,47.8852,38.084,32.4756
+"Daily pattern, noisy sensors",49.7925,47.9994,37.9905,29.5743,6.91269,1.7961
+Sharp morning shade,49.7046,47.897,36.2548,18.3898,-0.590643,-24.1068
+Daily pattern with extra loss when humid,-2.7157,22.7743,23.7138,24.3907,1.24085,-18.6722
+Inaccurate physical model,40.3465,46.2124,32.6302,22.3046,11.6911,1.502
+"Daily pattern, no irradiance misreadings",42.2355,37.3893,30.3396,19.1922,1.50327,7.42173

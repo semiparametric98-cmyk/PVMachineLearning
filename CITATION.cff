@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated MethodsX article."
+title: "Hybrid Physics–Fourier–LightGBM method for water-cooled photovoltaic power"
+abstract: "Code, measured data, and results for the article 'An Explainable Physics–Fourier–LightGBM Hybrid Method for Predicting Water-Cooled Photovoltaic Power from Small Datasets in a Tropical Rainforest Climate'."
+type: software
+authors:
+  - family-names: Hamdani
+    given-names: Dadan
+    affiliation: Universitas Mulawarman
+    email: dadanhamdani@fmipa.unmul.ac.id
+  - family-names: Munir
+    given-names: Rahmawati
+    affiliation: Universitas Mulawarman
+  - family-names: Dani
+    given-names: Andrea Tri Rian
+    affiliation: Universitas Mulawarman
+  - family-names: Intifadhah
+    given-names: Sahara Hamas
+    affiliation: Universitas Mulawarman
+  - family-names: Subagiyo
+    given-names: Lambang
+    affiliation: Universitas Mulawarman
+keywords:
+  - photovoltaic power
+  - water spray cooling
+  - Fourier series
+  - LightGBM
+  - Shapley values
+  - small datasets
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/semiparametric98-cmyk/PVMachineLearning"
+# Add after publication:
+# doi: "<article DOI>"

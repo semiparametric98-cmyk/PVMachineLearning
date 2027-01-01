@@ -1,0 +1,9 @@
+comparator,mae_reduction_W,days_better_of_6,p,p_holm
+LightGBM,0.270811,6,0.03125,0.25
+LightGBM (MAE-tuned),0.187208,6,0.03125,0.25
+Penalized Fourier + ML ensemble,0.120234,6,0.03125,0.25
+XGBoost,0.307284,6,0.03125,0.25
+MLR,0.156158,5,0.0625,0.25
+Physics only,0.0731773,5,0.09375,0.28125
+SVR,0.0501085,4,0.28125,0.5625
+SVR (MAE-tuned),0.1118,3,0.625,0.625
